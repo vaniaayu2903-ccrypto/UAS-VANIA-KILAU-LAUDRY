@@ -3,12 +3,17 @@
 UAS Pemrograman Web 1, Universitas Pamulang Kampus Serang, Semester Ganjil 2026/2027
 
 ## Identitas
-| Keterangan | Isi |
+| Keterangan
 |---|---|
-| Nama | **[ISI NAMA]** |
-| NIM | **[ISI NIM]** |
+| Nama | **[SILVANIA AYU HANDAYANI]** |
+| NIM | **[241091700261]** |
 | Nomor Absensi | 24 |
 | Tema | Website Layanan Laundry |
+
+## Tautan
+- Website: **[ISI TAUTAN GITHUB PAGES]**
+- Video tutorial: **[ISI TAUTAN VIDEO]**
+
 
 ## Deskripsi dan Tujuan
 Kilau Laundry adalah website simulasi layanan laundry. Tujuannya membantu pelanggan melihat jenis layanan, harga, dan estimasi pengerjaan, lalu memesan secara online tanpa harus bertanya langsung ke outlet.
@@ -48,16 +53,5 @@ AJAX tidak berjalan jika `index.html` dibuka langsung (klik dua kali). Gunakan s
 
 Alternatif: jalankan `python -m http.server 8000` di folder proyek, lalu buka `http://localhost:8000`.
 
-## Tautan
-- Website: **[ISI TAUTAN GITHUB PAGES]**
-- Video tutorial: **[ISI TAUTAN VIDEO]**
 
-## Screenshot
-### Komputer
-![Halaman utama](screenshots/desktop.png)
-### Validasi formulir
-![Validasi](screenshots/validasi.png)
-### Daftar pesanan
-![Daftar pesanan](screenshots/daftar-pesanan.png)
-### Smartphone
-<img src="screenshots/mobile.png" alt="Tampilan smartphone" width="300">
+
