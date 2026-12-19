@@ -1,0 +1,8 @@
+[
+  { "id": "kiloan", "nama": "Cuci Kering Lipat", "harga": 6000, "satuan": "kg", "minimal": 3, "hari": 2, "ikon": "images/cuci.svg", "deskripsi": "Pakaian harian dicuci, dikeringkan, dan dilipat rapi." },
+  { "id": "komplit", "nama": "Cuci Setrika", "harga": 8000, "satuan": "kg", "minimal": 3, "hari": 3, "ikon": "images/setrika.svg", "deskripsi": "Cuci, kering, setrika, dan pewangi. Siap dipakai." },
+  { "id": "setrika", "nama": "Setrika Saja", "harga": 5000, "satuan": "kg", "minimal": 3, "hari": 2, "ikon": "images/setrika.svg", "deskripsi": "Untuk pakaian bersih yang tinggal dirapikan." },
+  { "id": "express", "nama": "Express 1 Hari", "harga": 12000, "satuan": "kg", "minimal": 3, "hari": 1, "ikon": "images/cuci.svg", "deskripsi": "Cuci setrika prioritas, selesai keesokan harinya." },
+  { "id": "bedcover", "nama": "Cuci Bed Cover", "harga": 30000, "satuan": "pcs", "minimal": 1, "hari": 3, "ikon": "images/selimut.svg", "deskripsi": "Bed cover dan selimut tebal dicuci terpisah." },
+  { "id": "sepatu", "nama": "Cuci Sepatu", "harga": 35000, "satuan": "pasang", "minimal": 1, "hari": 4, "ikon": "images/sepatu.svg", "deskripsi": "Pembersihan sepatu sneakers dan kanvas." }
+]
