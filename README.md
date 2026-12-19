@@ -3,16 +3,14 @@
 UAS Pemrograman Web 1, Universitas Pamulang Kampus Serang, Semester Ganjil 2026/2027
 
 ## Identitas
-| Keterangan
-|---|---|
 | Nama | **[SILVANIA AYU HANDAYANI]** |
 | NIM | **[241091700261]** |
 | Nomor Absensi | 24 |
 | Tema | Website Layanan Laundry |
 
 ## Tautan
-- Website: **[ISI TAUTAN GITHUB PAGES]**
-- Video tutorial: **[ISI TAUTAN VIDEO]**
+- **Website** :https://vaniaayu2903-ccrypto.github.io/UAS-VANIA-KILAU-LAUDRY/
+- **Video tutorial** :https://youtu.be/QtEO8nELAoY?is=j_fw97-uwPoV-X8P
 
 
 ## Deskripsi dan Tujuan
